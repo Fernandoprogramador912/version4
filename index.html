@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI English Teacher - Conversación con IA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 AI English Teacher</h1>
+            <p>Conversa con tu profesor de inglés virtual</p>
+        </header>
+
+        <main>
+            <div class="chat-container">
+                <div class="messages" id="messages">
+                    <div class="message ai-message">
+                        <div class="message-content">
+                            ¡Hola! Soy tu profesor de inglés virtual. Toca el botón de micrófono para empezar a conversar conmigo. 🎙️
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="micButton" class="mic-button">
+                        <span class="mic-icon">🎙️</span>
+                        <span class="mic-text">Hablar</span>
+                    </button>
+                    <div class="status" id="status">Listo para escuchar</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Web Speech API + GPT-4o</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
